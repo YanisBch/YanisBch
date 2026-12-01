@@ -2,7 +2,7 @@
 
 # Hi, I'm Yanis 👋
 
-**AI Engineering student** · passionate about Generative AI and learning by building
+**AI Engineering student** · focused on Reinforcement Learning and learning by building
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yanisbouchouari)
 
@@ -12,25 +12,25 @@
 
 ## 🔭 About
 
-I'm an aspiring AI engineer. My current focus is **Retrieval-Augmented Generation (RAG)**: connecting LLMs to private documents so they can answer grounded questions.
+I'm an aspiring AI engineer, now specializing in **Reinforcement Learning (RL)**: training agents that learn optimal behavior through trial, error and reward.
 
-- 🧪 **Currently building:** a RAG pipeline to query course documents ([RAG](https://github.com/YanisBch/RAG))
-- 🎵 **Recent project:** audio-to-MIDI piano transcription with deep learning ([piano-transcriber](https://github.com/YanisBch/piano-transcriber))
-- 🌱 **Learning:** vector databases, embeddings, LLM orchestration, back-end development
+- 🎯 **Current focus:** RL fundamentals (Q-learning, value-based methods) and building agents from scratch
+- 🎵 **Previous project:** audio-to-MIDI piano transcription with deep learning ([piano-transcriber](https://github.com/YanisBch/piano-transcriber))
+- 🌱 **Learning:** Markov decision processes, policy gradients, deep RL, simulation environments
 
 ## 🚀 Featured projects
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**RAG / StudyHelper**](https://github.com/YanisBch/RAG) | Chat with PDF and Markdown documents using retrieval + an LLM | Python, ChromaDB, Gemini, Chainlit |
-| [**piano-transcriber**](https://github.com/YanisBch/piano-transcriber) | Transcribes piano `.wav` recordings into `.mid` files | Python, PyTorch, Librosa |
+| **Q-learning agent (Pygame)** | Q-learning agent that learns the shortest path to a target on an 8×8 grid | Python, Pygame |
+| [**piano-transcriber**](https://github.com/YanisBch/piano-transcriber) | Transcribes piano `.wav` recordings into `.mid` files with a CNN | Python, PyTorch, Librosa |
 | [**ProgrammationBackEnd**](https://github.com/YanisBch/ProgrammationBackEnd) | Back-end course labs: data access layer | Java, Hibernate, MariaDB, Flyway |
 
 ## 💻 Tech stack
 
 **Languages:** Python · Java · JavaScript · HTML · CSS
 
-**AI / Data:** PyTorch · Librosa · ChromaDB · Gemini API · Chainlit
+**AI / RL:** PyTorch · Pygame · Librosa
 
 **Back-end & tools:** Hibernate · MariaDB · Docker · Git · GitHub
 
